@@ -52,7 +52,7 @@ This project is designed for cost optimization.
 
 - AWS Account with Route 53 hosted zone for `iamjossi.com`
 - Domain `iamjossi.com` — Name servers pointed to Route 53 (via HostAfrica in this project)
-- Terraform `>= 1.10.0`
+- Terraform 
 - AWS CLI v2 configured
 - Git
 
@@ -66,16 +66,23 @@ This project is designed for cost optimization.
 
 # 1. Clone this repository, then run commands
 -**cd Terraform-Boostrap**
+
 -**terraform init**
+
 -**terraform validate**
+
 -**terraform apply**
 (This creates an s3 bucket to be used as terraform backend for the application)
 
 # 2. Change Directory, then run commands
 -**cd Active-Active-Failover**
+
 -**terraform init -migrate-state**: (This migrates the state file to the s3 bucket created in Terrafrom-Boostrap)
+
 -**terraform validate**
+
 -**terraform plan**
+
 -**terraform apply**
 (This deploys the infrastructure and application)
 
@@ -111,5 +118,8 @@ curl -s https://iamjossi.com/health
 -**terraform destroy**
 (This destroys the infrastructure and application)
 
+
 -**cd Terraform-Bootstrap**
+
+
 -**terraform destroy**
