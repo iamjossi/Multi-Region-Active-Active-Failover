@@ -65,25 +65,25 @@ This project is designed for cost optimization.
 ## To Build This
 
 # 1. Clone this repository, then run commands
--**cd Terraform-Boostrap**
+- **cd Terraform-Boostrap**
 
--**terraform init**
+- **terraform init**
 
--**terraform validate**
+- **terraform validate**
 
--**terraform apply**
+- **terraform apply**
 (This creates an s3 bucket to be used as terraform backend for the application)
 
 # 2. Change Directory, then run commands
--**cd Active-Active-Failover**
+- **cd Active-Active-Failover**
 
--**terraform init -migrate-state**: (This migrates the state file to the s3 bucket created in Terrafrom-Boostrap)
+- **terraform init -migrate-state**: (This migrates the state file to the s3 bucket created in Terrafrom-Boostrap)
 
--**terraform validate**
+- **terraform validate**
 
--**terraform plan**
+- **terraform plan**
 
--**terraform apply**
+- **terraform apply**
 (This deploys the infrastructure and application)
 
 # 3. Testing The Application
@@ -115,11 +115,11 @@ curl -s https://iamjossi.com/health
 
 
 # 5. To Destroy the Application After Testing
--**terraform destroy**
+- **terraform destroy**
 (This destroys the infrastructure and application)
 
 
--**cd Terraform-Bootstrap**
+- **cd Terraform-Bootstrap**
 
 
--**terraform destroy**
+- **terraform destroy**
