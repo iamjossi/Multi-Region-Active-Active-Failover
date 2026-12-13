@@ -65,7 +65,7 @@ This project is designed for cost optimization.
 ## To Build This
 
 # 1. Clone this repository, then run commands
-- **cd Terraform-Boostrap**
+- **cd Terraform-Bootstrap**
 
 - **terraform init**
 
@@ -77,7 +77,7 @@ This project is designed for cost optimization.
 # 2. Change Directory, then run commands
 - **cd Active-Active-Failover**
 
-- **terraform init -migrate-state**: (This migrates the state file to the s3 bucket created in Terrafrom-Boostrap)
+- **terraform init -migrate-state**: (This migrates the state file to the s3 bucket created in Terrafrom-Bootstrap)
 
 - **terraform validate**
 
@@ -122,4 +122,4 @@ curl -s https://iamjossi.com/health
 - **cd Terraform-Bootstrap**
 
 
-- **terraform destroy**
+- **terraform destroy** (This destroys the s3 bucket used as terraform backend)
