@@ -7,7 +7,7 @@ This is how real companies run a site that must stay up when an entire AWS regio
 A visitor in Accra, London, or New York hits the closest healthy region automatically. If `us-east-1` fails, traffic keeps serving from `eu-west-2`. Cart data is replicated globally. Infrastructure is fully deployed by terraform, secure, and cost-optimized.
 
 Architecture
-![AWS Multi-Region Active-Active Architecture](images/Active-Active-Failover1.jpg)
+![AWS Multi-Region Active-Active Architecture](images/Active-Active-Failover2.jpg)
 
 Traffic Flow
 
