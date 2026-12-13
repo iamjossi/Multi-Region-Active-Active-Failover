@@ -7,7 +7,7 @@ This is how real companies run a site that must stay up when an entire AWS regio
 A visitor in Accra, London, or New York hits the closest healthy region automatically. If `us-east-1` fails, traffic keeps serving from `eu-west-2`. Cart data is replicated globally. Infrastructure is fully deployed by terraform, secure, and cost-optimized.
 
 Architecture
-![AWS Multi-Region Active-Active Architecture](images/Active-Active-Failover.jpg)
+![AWS Multi-Region Active-Active Architecture](images/Active-Active-Failover1.jpg)
 
 Traffic Flow
 
@@ -65,18 +65,18 @@ This project is designed for cost optimization.
 ## To Build This
 
 # 1. Clone this repository, then run commands
-cd Terraform-Boostrap
-terraform init
-terraform validate
-terraform apply
+-**cd Terraform-Boostrap**
+-**terraform init**
+-**terraform validate**
+-**terraform apply**
 (This creates an s3 bucket to be used as terraform backend for the application)
 
 # 2. Change Directory, then run commands
-cd Active-Active-Failover
-terraform init -migrate-state (This migrates the state file to the s3 bucket created in Terrafrom-Boostrap)
-terraform validate
-terraform plan
-terraform apply
+-**cd Active-Active-Failover**
+-**terraform init -migrate-state**: (This migrates the state file to the s3 bucket created in Terrafrom-Boostrap)
+-**terraform validate**
+-**terraform plan**
+-**terraform apply**
 (This deploys the infrastructure and application)
 
 # 3. Testing The Application
@@ -108,8 +108,8 @@ curl -s https://iamjossi.com/health
 
 
 # 5. To Destroy the Application After Testing
-terraform destroy
+-**terraform destroy**
 (This destroys the infrastructure and application)
 
-cd Terraform-Bootstrap
-terraform destroy
+-**cd Terraform-Bootstrap**
+-**terraform destroy**
