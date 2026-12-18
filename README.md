@@ -1,4 +1,4 @@
-Building a Production-Grade Multi-Region Active-Active Failover E-Commerce Platform on AWS: Secure, Highly Available, Scalable, and Cost-Optimized.
+### Building a Production-Grade Multi-Region Active-Active Failover E-Commerce Platform on AWS: Secure, Highly Available, Scalable, and Cost-Optimized.
 
 How I built a resilient global e-commerce architecture using Terraform, WAF, Auto Scaling, and DynamoDB Global Tables
 
@@ -9,7 +9,7 @@ A visitor in Accra, London, or New York hits the closest healthy region automati
 Architecture
 ![AWS Multi-Region Active-Active Architecture](images/Active-Active-Failover2.jpg)
 
-Traffic Flow
+### Traffic Flow
 
 1.  A user types `https://iamjossi.com` in browser.
 2.  **Route 53** answers with the ALB IP of the lowest-latency healthy region. Health checks run every 30s. If one ALB is unhealthy, Route 53 stops returning it.
@@ -95,21 +95,21 @@ Items were selected and saved in the database. Saved items were queried in the d
 
 aws autoscaling update-auto-scaling-group --auto-scaling-group-name iamjossi-euw2-asg --region eu-west-2 --min-size 0 --max-size 0 --desired-capacity 0
 
-This code kills the application in eu-west-2 closer to the user and application fails over to us-east-1
+This command kills the application in eu-west-2 closer to the user and application fails over to us-east-1
 
 After 5mins, refresh browser.
 
 curl -s https://iamjossi.com/health
 
-This code shows the region the application is being served from.
+This command shows the region the application is being served from.
 
 2. To restore the application in eu-west-2
 
 aws autoscaling update-auto-scaling-group --auto-scaling-group-name iamjossi-euw2-asg --region eu-west-2 --min-size 1 --max-size 2 --desired-capacity 1
 
-This code restores the application in eu-west-2 and user gets re-routed to eu-west-2 for low latency.
+This command restores the application in eu-west-2 and user gets re-routed to eu-west-2 for low latency.
 
-To confirm, use this code to check
+To confirm, use this command to check
 
 curl -s https://iamjossi.com/health
 
